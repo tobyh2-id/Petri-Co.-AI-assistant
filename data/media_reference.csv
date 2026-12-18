@@ -1,0 +1,25 @@
+component,group,MS,WPM,B5
+NH4NO3,macro,1650,400,0
+KNO3,macro,1900,0,2500
+Ca(NO3)2·4H2O,macro,0,556,0
+CaCl2·2H2O,macro,440,96,150
+MgSO4·7H2O,macro,370,370,250
+KH2PO4,macro,170,170,0
+K2SO4,macro,0,990,0
+(NH4)2SO4,macro,0,0,134
+NaH2PO4·H2O,macro,0,0,150
+H3BO3,micro,6.2,6.2,3
+MnSO4·4H2O,micro,22.3,0,0
+MnSO4·H2O,micro,0,22.3,10
+ZnSO4·7H2O,micro,8.6,8.6,2
+KI,micro,0.83,0,0.75
+Na2MoO4·2H2O,micro,0.25,0.25,0.25
+CuSO4·5H2O,micro,0.025,0.25,0.025
+CoCl2·6H2O,micro,0.025,0,0.025
+FeSO4·7H2O,iron,27.8,27.8,27.8
+Na2EDTA·2H2O,iron,37.3,37.3,37.3
+myo-inositol,vitamin,100,100,100
+nicotinic acid,vitamin,0.5,0.5,1
+pyridoxine HCl,vitamin,0.5,0.5,1
+thiamine HCl,vitamin,0.1,1,10
+glycine,vitamin,2,2,0
